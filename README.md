@@ -69,19 +69,6 @@ Jest, Vitest, React Testing Library, Playwright, Cypress
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=7C3AED&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=c9d1d9&langs_count=8" alt="Top languages" />
-</a>
-
-</div>
-
----
-
 ## Education & Certifications
 
 - **Frontend Development Fundamentals** — Certification
